@@ -1,4 +1,4 @@
-const CACHE_VERSION = "pwa-v6";
+const CACHE_VERSION = "pwa-v7";
 const CACHE_NAME = `trainer-calendar-${CACHE_VERSION}`;
 
 const APP_ASSETS = [
@@ -8,7 +8,7 @@ const APP_ASSETS = [
   "./app.js",
   "./firebase.js",
   "./manifest.json",
-  "./icons/calendar-v6.svg",
+  "./icons/calendar-v7.svg",
   "./icon-animations/plugin.json"
 ];
 

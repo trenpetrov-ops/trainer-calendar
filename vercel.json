@@ -1,5 +1,7 @@
 {
   "version": 2,
-  "buildCommand": "CI= npm run build",
-  "outputDirectory": "build"
+  "framework": null,
+  "buildCommand": "echo Static PWA",
+  "installCommand": "echo No dependencies",
+  "outputDirectory": "pwa"
 }

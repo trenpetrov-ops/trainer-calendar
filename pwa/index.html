@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#f9f9f9">
+    <title>Trainer Calendar</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="./icons/icon-192.png">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+
+<style>html,body{overscroll-behavior:none;touch-action:pan-x pan-y} *{overscroll-behavior:none}</style><script>document.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey)e.preventDefault()},{passive:false});document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['+','=','-','0'].includes(e.key))e.preventDefault()});for(const type of ['gesturestart','gesturechange','gestureend'])document.addEventListener(type,e=>e.preventDefault(),{passive:false});</script></head>
+<body>
+<div id="app"></div>
+
+
+<button id="fab-toggle" class="fab-btn" aria-label="Открыть клиентов" title="Открыть клиентов">
+
+    <div id="plugin-icon" class="lottie-icon">
+
+    </div>
+</button>
+
+<script type="module" src="./app.js"></script>
+<script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        const isLocalDev = ['127.0.0.1', 'localhost'].includes(location.hostname);
+        if (isLocalDev) {
+          navigator.serviceWorker.getRegistrations()
+            .then(regs => regs.forEach(reg => reg.unregister()))
+            .catch(() => {});
+          return;
+        }
+
+        navigator.serviceWorker.register('./service-worker.js')
+          .then(reg => console.log('✅ ServiceWorker зарегистрирован', reg))
+          .catch(err => console.log('❌ Ошибка ServiceWorker', err));
+      });
+    }
+</script>
+
+</body>
+</html>

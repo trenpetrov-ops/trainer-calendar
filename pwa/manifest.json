@@ -6,7 +6,7 @@
   "background_color": "#ffffff",
   "icons": [
     {
-      "src": "icons/calendar-v5.svg",
+      "src": "icons/calendar-v6.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
